@@ -23,7 +23,7 @@ This file applies organization-wide. Individual repositories may add their own `
 - Keep PRs focused. One logical change per PR.
 - Include a clear description of what changed and why.
 - Link the issue the PR closes (`Closes #123`).
-- Expect a review from a member of the `engineering` team. Critical paths may also require a `security` review (handled by Sebastion AI on every PR).
+- Expect a review from a member of the `engineering` team. Critical paths may also require a `security` review (handled by Andesyte Code Security on every PR).
 - CI must pass before merge.
 
 ## Code style

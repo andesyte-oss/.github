@@ -24,6 +24,6 @@ This applies to all spaces operated by Andesyte: GitHub repositories, issue trac
 
 ## Enforcement
 
-Report concerns to **hello@foundationmachines.com** with the subject line `[conduct]`. Reports are reviewed by a maintainer who is not the subject of the report. Possible outcomes include a private warning, a public warning, a temporary ban, or a permanent ban from the organization's projects.
+Report concerns to **hello@andesyte.com** with the subject line `[conduct]`. Reports are reviewed by a maintainer who is not the subject of the report. Possible outcomes include a private warning, a public warning, a temporary ban, or a permanent ban from the organization's projects.
 
 This policy is adapted from the Contributor Covenant 2.1.
