@@ -39,4 +39,4 @@ rsvg-convert -w 1280 -h 640  branding/social-preview.svg -o branding/social-prev
 
 ## Usage
 
-These assets are published as part of the Andesyte organisation profile. They identify the Andesyte brand and may not be used to imply endorsement, partnership, or affiliation without permission. For brand or partnership questions, contact hello@foundationmachines.com.
+These assets are published as part of the Andesyte organisation profile. They identify the Andesyte brand and may not be used to imply endorsement, partnership, or affiliation without permission. For brand or partnership questions, contact hello@andesyte.com.

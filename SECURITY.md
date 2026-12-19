@@ -6,7 +6,7 @@ Andesyte builds security tooling, so we take vulnerabilities in our own code ser
 
 Please do not open public issues for security reports.
 
-Email **hello@foundationmachines.com** with the subject line `[security]` and:
+Email **hello@andesyte.com** with the subject line `[security]` and:
 
 - A description of the issue and its potential impact.
 - Steps to reproduce, or a proof-of-concept.
@@ -21,8 +21,8 @@ If you prefer encrypted communication, request our PGP key in your initial email
 In scope:
 
 - Source code in repositories owned by the `andesyte-oss` GitHub organization.
-- The Sebastion AI GitHub App (https://github.com/apps/sebastion-code-security) and its production endpoints.
-- foundationmachines.ai and any subdomains we operate.
+- The Andesyte Code Security GitHub App (https://github.com/apps/andesyte-code-security) and its production endpoints.
+- andesyte.com and any subdomains we operate.
 
 Out of scope:
 

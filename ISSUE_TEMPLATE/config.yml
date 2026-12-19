@@ -3,6 +3,6 @@ contact_links:
   - name: Security vulnerability
     url: https://github.com/andesyte-oss/.github/blob/main/SECURITY.md
     about: Please report security issues privately, not in public issues.
-  - name: Sebastion AI support
-    url: https://foundationmachines.ai/contact
-    about: Questions or issues with Sebastion AI.
+  - name: Andesyte support
+    url: https://andesyte.com/contact
+    about: Questions or issues with Andesyte.
